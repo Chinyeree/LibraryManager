@@ -44,7 +44,7 @@ mysql -u root -p -e "source schema.sql"
 
 **Warning:** this script drops and recreates the `Books`, `Borrowers` and `Loans` tables in `LibraryDB`.
 
-### 2. Set your database login
+### 2. Set your database - using your dblogin information
 
 The app reads `DB_USER` (default `root`) and `DB_PASSWORD` from environment variables.
 
@@ -72,7 +72,7 @@ The app connects to `localhost:3306`.
 
 ## Usage
 
-- **Insert:** fill in the title and author, set Available, then click Insert.
-- **Update:** select a book, enter all its new details, then click Update.
-- **Delete:** select a book and click Delete. Its loan records are deleted too.
-- **Search:** type part of a title and click Search. Click Refresh to show all books again.
+- **Insert:** Fill in the title and author, set Available, then click Insert.
+- **Update:** Select a book, enter all its new details, then click Update.
+- **Delete:** Select a book and click Delete. Its loan records are deleted too.
+- **Search:** Type part of a title and click Search. Click Refresh to show all books again.
