@@ -1,0 +1,15 @@
+# Maven
+target/
+
+# Java compiled files
+*.class
+
+# IDE
+.idea/
+.vscode/
+
+# Mac
+.DS_Store
+
+# Environment variables
+.env

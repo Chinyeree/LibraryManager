@@ -1,0 +1,72 @@
+# Library Manager
+
+A JavaFX desktop app for managing a library's book records, backed by a MySQL database. Built as a Coursera course project.
+
+## Features
+
+- View all books in a table
+- Add, update and delete books
+- Search books by title (case-insensitive)
+- Sort books by title
+- Input checks and error messages
+
+
+## Built with
+
+- Java 21
+- JavaFX 22.0.2
+- MySQL 8 and JDBC (MySQL Connector/J 8.4.0)
+- Maven
+
+## Setup
+
+You need JDK 21, Maven and a running MySQL 8 server.
+
+### 1. Create the database
+
+From the project folder, in Command Prompt, macOS or Linux:
+
+```bash
+mysql -u root -p < schema.sql
+```
+
+In PowerShell:
+
+```powershell
+mysql -u root -p -e "source schema.sql"
+```
+
+**Warning:** this script drops and recreates the `Books`, `Borrowers` and `Loans` tables in `LibraryDB`.
+
+### 2. Set your database login
+
+The app reads `DB_USER` (default `root`) and `DB_PASSWORD` from environment variables.
+
+```bash
+# macOS or Linux
+export DB_USER=your_username
+export DB_PASSWORD=your_password
+
+# Windows PowerShell
+$env:DB_USER="your_username"
+$env:DB_PASSWORD="your_password"
+
+# Windows Command Prompt
+set DB_USER=your_username
+set DB_PASSWORD=your_password
+```
+
+### 3. Run the app
+
+```bash
+mvn clean javafx:run
+```
+
+The app connects to `localhost:3306`.
+
+## Usage
+
+- **Insert:** fill in the title and author, set Available, then click Insert.
+- **Update:** select a book, enter all its new details, then click Update.
+- **Delete:** select a book and click Delete. Its loan records are deleted too.
+- **Search:** type part of a title and click Search. Click Refresh to show all books again.
