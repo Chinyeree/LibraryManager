@@ -70,6 +70,24 @@ mvn clean javafx:run
 
 The app connects to `localhost:3306`.
 
+## Testing
+
+JUnit 5 is used for unit testing the `Book` class.
+
+The test suite currently covers:
+
+- **Book Creation:** Verifies that a book is initialized with the correct ID, title, author, and availability status.
+- **Property Updates:** Verifies that book details can be updated correctly.
+- **JavaFX Properties:** Checks that the JavaFX properties return the expected values.
+
+To run the tests, execute:
+
+```bash
+mvn clean test
+```
+
+**Test Results:** 3 tests passed, 0 failures, 0 errors.
+
 ## Usage
 
 - **Insert:** Fill in the title and author, set Available, then click Insert.
