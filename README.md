@@ -18,6 +18,12 @@ A JavaFX desktop app for managing a library's book records, backed by a MySQL da
 - MySQL 8 and JDBC (MySQL Connector/J 8.4.0)
 - Maven
 
+## Screenshots
+
+### Main Dashboard
+<img width="797" height="628" alt="Screenshot 2026-12-29 at 8 01 58 PM" src="https://github.com/user-attachments/assets/f52b8f4a-1ed3-453e-8129-69b214eae226" />
+
+
 ## Setup
 
 You need JDK 21, Maven and a running MySQL 8 server.
