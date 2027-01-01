@@ -1,5 +1,7 @@
 # Library Manager
 
+![Java CI](https://github.com/Chinyeree/LibraryManager/actions/workflows/maven.yml/badge.svg)
+
 A JavaFX desktop app for managing a library's book records, backed by a MySQL database. Built as a Coursera course project.
 
 ## Features
